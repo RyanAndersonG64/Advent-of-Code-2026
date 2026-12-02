@@ -22,12 +22,12 @@ int productOfMostCommonIds(int[] ids, int numberOfTopIds)
     }
 
     var topIds = idCounts.OrderByDescending(id => id.Value).Take(numberOfTopIds).ToArray();
-    int top3Product = 1;
+    int topIdProduct = 1;
     foreach (var idCount in topIds)
     {
-        top3Product *= idCount.Key;
+        topIdProduct *= idCount.Key;
     }
 
-    return top3Product;
+    return topIdProduct;
 }
 
