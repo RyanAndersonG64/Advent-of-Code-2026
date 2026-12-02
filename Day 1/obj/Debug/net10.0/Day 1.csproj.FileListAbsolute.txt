@@ -12,3 +12,4 @@ C:\Users\bounc\Advent of Code 2026\Day 1\obj\Debug\net10.0\refint\Day 1.dll
 C:\Users\bounc\Advent of Code 2026\Day 1\obj\Debug\net10.0\Day 1.pdb
 C:\Users\bounc\Advent of Code 2026\Day 1\obj\Debug\net10.0\Day 1.genruntimeconfig.cache
 C:\Users\bounc\Advent of Code 2026\Day 1\obj\Debug\net10.0\ref\Day 1.dll
+C:\Users\bounc\Advent of Code 2026\Day 1\obj\Debug\net10.0\Day 1.sourcelink.json
