@@ -99,10 +99,7 @@ Dictionary<(int, int), (int, int)> PotentialRotatedSquares(List<(int row, int co
 {
     Dictionary<(int, int), (int, int)> potentialRotatedSquares = new();
 
-    // Max left and right displacement are the topmost corner's distance from left and right edges
-    // Max horizontal displacement takes the Max rather than the Min because nothing is known
-        // about the topmost corner's horizontal position relative to the other corners
-    // Max vertical displacement is half the distance from the bottom, since the topmost corner will always have all three other corners be below it
+    // Set max displacement steps as topmost corner's distances from left and right edges
     foreach ((int r, int c) in coords)
     {
         int maxDisplacement1 = columns - c - 1;
