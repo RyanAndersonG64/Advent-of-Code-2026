@@ -4,18 +4,18 @@ int[] containerIds = File.ReadAllLines("input.txt").Select(int.Parse).ToArray();
 
 // Part 1 Solution
 
-int top3Product = productOfIds(containerIds, 3, true);
+int top3Product = ProductOfIds(containerIds, 3, true);
 Console.WriteLine(top3Product);
 
 // Part 2 Solution
 
-int bottom3Product = productOfIds(containerIds, 3, false);
+int bottom3Product = ProductOfIds(containerIds, 3, false);
 Console.WriteLine(bottom3Product);
 
 
 // ID Sorting function
 
-int productOfIds(int[] ids, int numberOfIdsToSelect, bool mostCommon)
+int ProductOfIds(int[] ids, int numberOfIdsToSelect, bool mostCommon)
 {
 
     var idCounts = new Dictionary<int, int>();
