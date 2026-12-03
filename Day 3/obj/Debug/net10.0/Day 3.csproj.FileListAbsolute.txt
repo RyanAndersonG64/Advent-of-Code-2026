@@ -1,0 +1,15 @@
+C:\Users\bounc\Advent of Code 2026\Day 3\bin\Debug\net10.0\Day 3.exe
+C:\Users\bounc\Advent of Code 2026\Day 3\bin\Debug\net10.0\Day 3.deps.json
+C:\Users\bounc\Advent of Code 2026\Day 3\bin\Debug\net10.0\Day 3.runtimeconfig.json
+C:\Users\bounc\Advent of Code 2026\Day 3\bin\Debug\net10.0\Day 3.dll
+C:\Users\bounc\Advent of Code 2026\Day 3\bin\Debug\net10.0\Day 3.pdb
+C:\Users\bounc\Advent of Code 2026\Day 3\obj\Debug\net10.0\Day 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bounc\Advent of Code 2026\Day 3\obj\Debug\net10.0\Day 3.AssemblyInfoInputs.cache
+C:\Users\bounc\Advent of Code 2026\Day 3\obj\Debug\net10.0\Day 3.AssemblyInfo.cs
+C:\Users\bounc\Advent of Code 2026\Day 3\obj\Debug\net10.0\Day 3.csproj.CoreCompileInputs.cache
+C:\Users\bounc\Advent of Code 2026\Day 3\obj\Debug\net10.0\Day 3.sourcelink.json
+C:\Users\bounc\Advent of Code 2026\Day 3\obj\Debug\net10.0\Day 3.dll
+C:\Users\bounc\Advent of Code 2026\Day 3\obj\Debug\net10.0\refint\Day 3.dll
+C:\Users\bounc\Advent of Code 2026\Day 3\obj\Debug\net10.0\Day 3.pdb
+C:\Users\bounc\Advent of Code 2026\Day 3\obj\Debug\net10.0\Day 3.genruntimeconfig.cache
+C:\Users\bounc\Advent of Code 2026\Day 3\obj\Debug\net10.0\ref\Day 3.dll
