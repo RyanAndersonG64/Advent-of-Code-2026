@@ -14,7 +14,6 @@ Console.WriteLine(minTotalInstructions);
 // Part 2 solution
 
 string megaBarcode = string.Concat(inputBarcodes);
-// string cleanedMegaBarcode = megaBarcode.ReplaceLineEndings("");
 List<(char, int)> megaBarcodeCharPositions = BarcodeCharPositions(megaBarcode);
 int megaBarcodeInstructions = MinimumInstructions(megaBarcodeCharPositions);
 Console.WriteLine(megaBarcodeInstructions);
@@ -47,14 +46,21 @@ int MinimumInstructions(List<(char letter, int index)> charPositions)
         return 1;
     }
 
+    // Loop bounds are the number of unique letters (shortest possible instruction set)
+    // To highest index a letter appears in (longest possible instruction set)
     int upperBound = charPositions.Max(p => p.index) + 1;
     for (int i = uniqueChars; i <= upperBound; i++)
     {
+        // Make a dictionary of letter and index to build instruction set of length i
         Dictionary<int, char> instructionSet = new();
         bool isValid = true;
 
         foreach ((char c, int n) in charPositions)
         {
+            // Use modulo to check whether an instruction set of length i
+            // Would place a letter where a different letter already exists
+            // If it would, declare this length invalid and end the loop
+            // If it would not, add the letter and index to the instruction set
             int patternIndex = n % i;
             if (instructionSet.TryGetValue(patternIndex, out char h))
             {
@@ -69,10 +75,13 @@ int MinimumInstructions(List<(char letter, int index)> charPositions)
                 instructionSet.Add(patternIndex, c);
             }
         }
+        // If instruction set of length i was never invalidated
+        // Then i is the shortest possible length and can be returned without needing to check longer lengths
         if (isValid)
         {
             return i;
         }
     }
+    // As a failsafe, return upperBound if all previous checks are invalidated
     return upperBound;
 }
